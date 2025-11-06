@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Census">
         <activity
+            android:name=".ui.PersonFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.PersonListActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
